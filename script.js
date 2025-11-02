@@ -3,7 +3,6 @@ const X0 = 0.6;
 const X1 = 2.6;
 const Y0 = 1.5;
 const Y1 = 3.78;
- 
 let canv, gl;
 let animState;
 
