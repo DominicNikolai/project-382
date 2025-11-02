@@ -1,5 +1,3 @@
-"use strict";
-
 const NB_ITER = 6;
 const X0 = 0.6;
 const X1 = 2.6;
